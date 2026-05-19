@@ -43,14 +43,3 @@ bin/
 
 ### Mac OS ###
 .DS_Store
-
-### Terraform ###
-# Desconsidera o diretório de trabalho local do Terraform (.terraform)
-.terraform/
-
-# Desconsidera arquivos de estado local (Pois você deve usar um Backend Remoto como S3)
-*.tfstate
-*.tfstate.backup
-
-# Desconsidera o arquivo de lock de provedores
-.terraform.lock.hcl
