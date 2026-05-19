@@ -10,7 +10,7 @@ variable "queue_name" {
 
 variable "app_image" {
   type    = string
-  default = "197476564977.dkr.ecr.us-east-1.amazonaws.com/cardsmockgenerator:latest"
+  default = "197476564977.dkr.ecr.us-east-1.amazonaws.com/cardsmockgeneratorv2:latest"
 }
 
 variable "subnets" {

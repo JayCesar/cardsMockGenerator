@@ -1,6 +1,6 @@
 # Cluster ECS lógico
 resource "aws_ecs_cluster" "projeto_cluster" {
-  name = "projeto-cartao-cluster"
+  name = "projeto-cartao-cluster-v2"
 }
 
 # Grupo de Logs para você acompanhar os prints do Kotlin pelo CloudWatch
